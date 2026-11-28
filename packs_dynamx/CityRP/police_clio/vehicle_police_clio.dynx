@@ -1,6 +1,6 @@
 // vehicle_police_clio.dynx - Clio police (recrues) - positions format Blender (X, avant=-Y, Z haut)
-Name: Police Clio (Recrue)
-Description: Petite citadine de police pour les recrues (cityRP)
+Name: Police Clio (Recrue) - Valestria
+Description: Petite citadine de police pour les recrues (cityRP) - Marque Valestria
 Model: obj/police_clio/police_clio.obj
 DefaultEngine: CityRP.engine_police_clio
 DefaultSounds: CityRP.sounds_police_clio
