@@ -1,4 +1,4 @@
-// engine_police_clio.dynx - Valestria police (cityRP)
+// engine_police_clio.dynx - petite citadine (valeurs de depart, a regler au prompt physique)
 Power: 1500
 MaxRPM: 6000
 Braking: 5

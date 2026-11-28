@@ -112,31 +112,31 @@
       "name": "CityRP/assets/dynamxmod/models/obj/police_clio/police_clio.mtl",
       "dir": "DynamX",
       "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/packs_dynamx/CityRP/assets/dynamxmod/models/obj/police_clio/police_clio.mtl",
-      "sha256": "754422a8ee49c1d1d609071c4cb21e43304df03ac67b9d6467374d075e39226a"
+      "sha256": "2a9fe2422ba1a813057af6e8324f4d83c484635d51e584ed77da393dae30c5bf"
     },
     {
       "name": "CityRP/assets/dynamxmod/models/obj/police_clio/police_clio.obj",
       "dir": "DynamX",
       "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/packs_dynamx/CityRP/assets/dynamxmod/models/obj/police_clio/police_clio.obj",
-      "sha256": "db3714966a0a3e3e71db90a202fea0bc7b5bca7173ffd7a6a34d5573a5aa8eef"
+      "sha256": "ab416b84ff3fac80248202487441a30f1b8f60cefd86fbb690dabc5d2fb9feb7"
     },
     {
       "name": "CityRP/assets/dynamxmod/models/obj/police_clio/police_clio.png",
       "dir": "DynamX",
       "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/packs_dynamx/CityRP/assets/dynamxmod/models/obj/police_clio/police_clio.png",
-      "sha256": "d666749255564c06f9170a1cb9bce41fddf4e115cf5032ee9b4e7f5c03c35009"
+      "sha256": "7931c2275e4878068628eac29e40c32a09162b6bc4ca889bd0f57fcd1597efab"
     },
     {
       "name": "CityRP/assets/dynamxmod/models/obj/police_clio/police_clio_wheel.mtl",
       "dir": "DynamX",
       "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/packs_dynamx/CityRP/assets/dynamxmod/models/obj/police_clio/police_clio_wheel.mtl",
-      "sha256": "754422a8ee49c1d1d609071c4cb21e43304df03ac67b9d6467374d075e39226a"
+      "sha256": "2a9fe2422ba1a813057af6e8324f4d83c484635d51e584ed77da393dae30c5bf"
     },
     {
       "name": "CityRP/assets/dynamxmod/models/obj/police_clio/police_clio_wheel.obj",
       "dir": "DynamX",
       "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/packs_dynamx/CityRP/assets/dynamxmod/models/obj/police_clio/police_clio_wheel.obj",
-      "sha256": "201e43cec4f2f5d9c0b92167c57c1d4dee1c46795b3a47d8fccf8b40f92416ef"
+      "sha256": "86ee853371bff49e38c6bd3714ef00e0f7a9a0323b65bffda6c42e39ca59d526"
     },
     {
       "name": "CityRP/garbage_truck/engine_garbage_truck.dynx",
@@ -172,25 +172,25 @@
       "name": "CityRP/police_clio/engine_police_clio.dynx",
       "dir": "DynamX",
       "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/packs_dynamx/CityRP/police_clio/engine_police_clio.dynx",
-      "sha256": "2ffc0e29f1d4464d400de3caacbf9c34745e348ec738b8fe524b453587b76177"
+      "sha256": "049f8c63245c6b43caee2006bc13ee9a7ec3175e52d4b627adb93167f0263777"
     },
     {
       "name": "CityRP/police_clio/sounds_police_clio.dynx",
       "dir": "DynamX",
       "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/packs_dynamx/CityRP/police_clio/sounds_police_clio.dynx",
-      "sha256": "10d17b7b8414d58b040484706311818457f30e5072f047fa0c0ee574340fd774"
+      "sha256": "2f1cc4e94701fa972b017796c141ab5f027169f8eda75ebd07852184fdba21c6"
     },
     {
       "name": "CityRP/police_clio/vehicle_police_clio.dynx",
       "dir": "DynamX",
       "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/packs_dynamx/CityRP/police_clio/vehicle_police_clio.dynx",
-      "sha256": "b3e57bb7eee5608338737a0cdea2eb0667f64c6188c670e563f9a568f3b4f50f"
+      "sha256": "1e73b38c662e32ecdfdbf72882103b1ec83cc2717d56ed728eef876d24727b9a"
     },
     {
       "name": "CityRP/police_clio/wheel_police_clio.dynx",
       "dir": "DynamX",
       "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/packs_dynamx/CityRP/police_clio/wheel_police_clio.dynx",
-      "sha256": "a916f6246e723aebeaf6adfb8c30603b397cac4e75cf4c27f45c9c9232a65590"
+      "sha256": "94b4e7498962477b158bc2bd244fa83651310a627b58a24c99da3831ca585ca2"
     },
     {
       "name": "MercedesVito2010_Mine3DModel/assets/dynamxmod/lang/en_US.lang",
