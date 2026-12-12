@@ -11,7 +11,7 @@
       "id": "valestria-1.12.2",
       "name": "ValestriaRP (Minecraft 1.12.2)",
       "description": "Serveur RP ValestriaRP",
-      "icon": null,
+      "icon": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/valestria-1.12.2.png",
       "version": "1.0.0",
       "address": "shrimp-nic.tun.ply.gg:25565",
       "minecraftVersion": "1.12.2",
@@ -20,7 +20,7 @@
         "largeImageText": "<FILL IN OR REMOVE DISCORD OBJECT>",
         "largeImageKey": "<FILL IN OR REMOVE DISCORD OBJECT>"
       },
-      "mainServer": false,
+      "mainServer": true,
       "autoconnect": true,
       "modules": [
         {
