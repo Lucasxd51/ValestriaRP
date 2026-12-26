@@ -254,6 +254,1612 @@
               }
             }
           ]
+        },
+        {
+          "id": "en_US.lang",
+          "name": "en_US.lang",
+          "type": "File",
+          "artifact": {
+            "size": 131,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/CityRP/assets/dynamxmod/lang/en_US.lang",
+            "MD5": "301e1733801bdf9fc2c57e820673055c",
+            "path": "DynamX/CityRP/assets/dynamxmod/lang/en_US.lang"
+          }
+        },
+        {
+          "id": "garbage_truck.mtl",
+          "name": "garbage_truck.mtl",
+          "type": "File",
+          "artifact": {
+            "size": 77,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/CityRP/assets/dynamxmod/models/obj/garbage_truck/garbage_truck.mtl",
+            "MD5": "ae1bdb587f66e196bfbafb19ca753b68",
+            "path": "DynamX/CityRP/assets/dynamxmod/models/obj/garbage_truck/garbage_truck.mtl"
+          }
+        },
+        {
+          "id": "garbage_truck.obj",
+          "name": "garbage_truck.obj",
+          "type": "File",
+          "artifact": {
+            "size": 80529,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/CityRP/assets/dynamxmod/models/obj/garbage_truck/garbage_truck.obj",
+            "MD5": "0c120fff59456a3afef7838df40a7049",
+            "path": "DynamX/CityRP/assets/dynamxmod/models/obj/garbage_truck/garbage_truck.obj"
+          }
+        },
+        {
+          "id": "garbage_truck.png",
+          "name": "garbage_truck.png",
+          "type": "File",
+          "artifact": {
+            "size": 6127,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/CityRP/assets/dynamxmod/models/obj/garbage_truck/garbage_truck.png",
+            "MD5": "370ff87fd593af3eb4021eca89f97b74",
+            "path": "DynamX/CityRP/assets/dynamxmod/models/obj/garbage_truck/garbage_truck.png"
+          }
+        },
+        {
+          "id": "garbage_truck_wheel.mtl",
+          "name": "garbage_truck_wheel.mtl",
+          "type": "File",
+          "artifact": {
+            "size": 77,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/CityRP/assets/dynamxmod/models/obj/garbage_truck/garbage_truck_wheel.mtl",
+            "MD5": "ae1bdb587f66e196bfbafb19ca753b68",
+            "path": "DynamX/CityRP/assets/dynamxmod/models/obj/garbage_truck/garbage_truck_wheel.mtl"
+          }
+        },
+        {
+          "id": "garbage_truck_wheel.obj",
+          "name": "garbage_truck_wheel.obj",
+          "type": "File",
+          "artifact": {
+            "size": 9626,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/CityRP/assets/dynamxmod/models/obj/garbage_truck/garbage_truck_wheel.obj",
+            "MD5": "b263433819026dab8b644380343e7055",
+            "path": "DynamX/CityRP/assets/dynamxmod/models/obj/garbage_truck/garbage_truck_wheel.obj"
+          }
+        },
+        {
+          "id": "police_clio.mtl",
+          "name": "police_clio.mtl",
+          "type": "File",
+          "artifact": {
+            "size": 75,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/CityRP/assets/dynamxmod/models/obj/police_clio/police_clio.mtl",
+            "MD5": "8737c396e337965ada447228510256cf",
+            "path": "DynamX/CityRP/assets/dynamxmod/models/obj/police_clio/police_clio.mtl"
+          }
+        },
+        {
+          "id": "police_clio.obj",
+          "name": "police_clio.obj",
+          "type": "File",
+          "artifact": {
+            "size": 150814,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/CityRP/assets/dynamxmod/models/obj/police_clio/police_clio.obj",
+            "MD5": "078fd7faed1f15367afc1fffddc3f9dc",
+            "path": "DynamX/CityRP/assets/dynamxmod/models/obj/police_clio/police_clio.obj"
+          }
+        },
+        {
+          "id": "police_clio.png",
+          "name": "police_clio.png",
+          "type": "File",
+          "artifact": {
+            "size": 12125,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/CityRP/assets/dynamxmod/models/obj/police_clio/police_clio.png",
+            "MD5": "3f830d1f614a2050fbd30ec9fdf3437b",
+            "path": "DynamX/CityRP/assets/dynamxmod/models/obj/police_clio/police_clio.png"
+          }
+        },
+        {
+          "id": "police_clio_wheel.mtl",
+          "name": "police_clio_wheel.mtl",
+          "type": "File",
+          "artifact": {
+            "size": 75,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/CityRP/assets/dynamxmod/models/obj/police_clio/police_clio_wheel.mtl",
+            "MD5": "8737c396e337965ada447228510256cf",
+            "path": "DynamX/CityRP/assets/dynamxmod/models/obj/police_clio/police_clio_wheel.mtl"
+          }
+        },
+        {
+          "id": "police_clio_wheel.obj",
+          "name": "police_clio_wheel.obj",
+          "type": "File",
+          "artifact": {
+            "size": 21078,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/CityRP/assets/dynamxmod/models/obj/police_clio/police_clio_wheel.obj",
+            "MD5": "cc5c4d4efadcb4fd1d9cc40cfe9047b9",
+            "path": "DynamX/CityRP/assets/dynamxmod/models/obj/police_clio/police_clio_wheel.obj"
+          }
+        },
+        {
+          "id": "engine_garbage_truck.dynx",
+          "name": "engine_garbage_truck.dynx",
+          "type": "File",
+          "artifact": {
+            "size": 583,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/CityRP/garbage_truck/engine_garbage_truck.dynx",
+            "MD5": "ffa9949fa2a3e7eb224772a1a6cf10f5",
+            "path": "DynamX/CityRP/garbage_truck/engine_garbage_truck.dynx"
+          }
+        },
+        {
+          "id": "sounds_garbage_truck.dynx",
+          "name": "sounds_garbage_truck.dynx",
+          "type": "File",
+          "artifact": {
+            "size": 499,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/CityRP/garbage_truck/sounds_garbage_truck.dynx",
+            "MD5": "f9f5ffb84b9f8bdc78f5b5cedb9a6bb0",
+            "path": "DynamX/CityRP/garbage_truck/sounds_garbage_truck.dynx"
+          }
+        },
+        {
+          "id": "vehicle_garbage_truck.dynx",
+          "name": "vehicle_garbage_truck.dynx",
+          "type": "File",
+          "artifact": {
+            "size": 1629,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/CityRP/garbage_truck/vehicle_garbage_truck.dynx",
+            "MD5": "46a947d2487e41a47200eda3dabc1d4d",
+            "path": "DynamX/CityRP/garbage_truck/vehicle_garbage_truck.dynx"
+          }
+        },
+        {
+          "id": "wheel_garbage_truck.dynx",
+          "name": "wheel_garbage_truck.dynx",
+          "type": "File",
+          "artifact": {
+            "size": 358,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/CityRP/garbage_truck/wheel_garbage_truck.dynx",
+            "MD5": "66158c9a7746ba1c51e04c0e3ffbf947",
+            "path": "DynamX/CityRP/garbage_truck/wheel_garbage_truck.dynx"
+          }
+        },
+        {
+          "id": "pack_info.dynx",
+          "name": "pack_info.dynx",
+          "type": "File",
+          "artifact": {
+            "size": 97,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/CityRP/pack_info.dynx",
+            "MD5": "a84a9affd289a601fa2292732e5eef17",
+            "path": "DynamX/CityRP/pack_info.dynx"
+          }
+        },
+        {
+          "id": "engine_police_clio.dynx",
+          "name": "engine_police_clio.dynx",
+          "type": "File",
+          "artifact": {
+            "size": 657,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/CityRP/police_clio/engine_police_clio.dynx",
+            "MD5": "bb0d53604eb58c536bfb0554b7d7875d",
+            "path": "DynamX/CityRP/police_clio/engine_police_clio.dynx"
+          }
+        },
+        {
+          "id": "sounds_police_clio.dynx",
+          "name": "sounds_police_clio.dynx",
+          "type": "File",
+          "artifact": {
+            "size": 499,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/CityRP/police_clio/sounds_police_clio.dynx",
+            "MD5": "f9f5ffb84b9f8bdc78f5b5cedb9a6bb0",
+            "path": "DynamX/CityRP/police_clio/sounds_police_clio.dynx"
+          }
+        },
+        {
+          "id": "vehicle_police_clio.dynx",
+          "name": "vehicle_police_clio.dynx",
+          "type": "File",
+          "artifact": {
+            "size": 1691,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/CityRP/police_clio/vehicle_police_clio.dynx",
+            "MD5": "8c35f0b9499900adb5215308ea22f8cf",
+            "path": "DynamX/CityRP/police_clio/vehicle_police_clio.dynx"
+          }
+        },
+        {
+          "id": "wheel_police_clio.dynx",
+          "name": "wheel_police_clio.dynx",
+          "type": "File",
+          "artifact": {
+            "size": 295,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/CityRP/police_clio/wheel_police_clio.dynx",
+            "MD5": "d42af72043b7a74efe7b86da52fba4ac",
+            "path": "DynamX/CityRP/police_clio/wheel_police_clio.dynx"
+          }
+        },
+        {
+          "id": "DartcherDynamX-BasicPack-4.0.dnxpack",
+          "name": "DartcherDynamX-BasicPack-4.0.dnxpack",
+          "type": "File",
+          "artifact": {
+            "size": 16705161,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/DartcherDynamX-BasicPack-4.0.dnxpack",
+            "MD5": "d7175a29b844ba9a19a8e1d9bb6e3995",
+            "path": "DynamX/DartcherDynamX-BasicPack-4.0.dnxpack"
+          }
+        },
+        {
+          "id": "KabPack_Classic-4.0.dnxpack",
+          "name": "KabPack_Classic-4.0.dnxpack",
+          "type": "File",
+          "artifact": {
+            "size": 3518249,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/KabPack_Classic-4.0.dnxpack",
+            "MD5": "254bcca12b0301dd5ed3d9bd5a8cd9a8",
+            "path": "DynamX/KabPack_Classic-4.0.dnxpack"
+          }
+        },
+        {
+          "id": "en_US.lang",
+          "name": "en_US.lang",
+          "type": "File",
+          "artifact": {
+            "size": 900,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/MercedesVito2010_Mine3DModel/assets/dynamxmod/lang/en_US.lang",
+            "MD5": "3d65ba0a65577c710dafdc9def9154dc",
+            "path": "DynamX/MercedesVito2010_Mine3DModel/assets/dynamxmod/lang/en_US.lang"
+          }
+        },
+        {
+          "id": "mercedesvito2010.mtl",
+          "name": "mercedesvito2010.mtl",
+          "type": "File",
+          "artifact": {
+            "size": 1048,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/MercedesVito2010_Mine3DModel/assets/dynamxmod/models/obj/car/mercedesvito2010.mtl",
+            "MD5": "20ff350a27b9f47062c5315fe082a909",
+            "path": "DynamX/MercedesVito2010_Mine3DModel/assets/dynamxmod/models/obj/car/mercedesvito2010.mtl"
+          }
+        },
+        {
+          "id": "mercedesvito2010_chassis_12.5.0.dc",
+          "name": "mercedesvito2010_chassis_12.5.0.dc",
+          "type": "File",
+          "artifact": {
+            "size": 5097,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/MercedesVito2010_Mine3DModel/assets/dynamxmod/models/obj/car/mercedesvito2010_chassis_12.5.0.dc",
+            "MD5": "c96ff418fa7d2fa0f29e08e4506e0877",
+            "path": "DynamX/MercedesVito2010_Mine3DModel/assets/dynamxmod/models/obj/car/mercedesvito2010_chassis_12.5.0.dc"
+          }
+        },
+        {
+          "id": "mercedesvito2010_wheel.mtl",
+          "name": "mercedesvito2010_wheel.mtl",
+          "type": "File",
+          "artifact": {
+            "size": 246,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/MercedesVito2010_Mine3DModel/assets/dynamxmod/models/obj/car/mercedesvito2010_wheel.mtl",
+            "MD5": "338269d48ae92ebdd7f9ce74ed268998",
+            "path": "DynamX/MercedesVito2010_Mine3DModel/assets/dynamxmod/models/obj/car/mercedesvito2010_wheel.mtl"
+          }
+        },
+        {
+          "id": "mercedesvito2010_wheel.obj",
+          "name": "mercedesvito2010_wheel.obj",
+          "type": "File",
+          "artifact": {
+            "size": 106876,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/MercedesVito2010_Mine3DModel/assets/dynamxmod/models/obj/car/mercedesvito2010_wheel.obj",
+            "MD5": "fc16bc3b29e65eeda80151435ef9fd92",
+            "path": "DynamX/MercedesVito2010_Mine3DModel/assets/dynamxmod/models/obj/car/mercedesvito2010_wheel.obj"
+          }
+        },
+        {
+          "id": "vito_black.png",
+          "name": "vito_black.png",
+          "type": "File",
+          "artifact": {
+            "size": 1901,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/MercedesVito2010_Mine3DModel/assets/dynamxmod/models/obj/car/texture/vito_black.png",
+            "MD5": "d661491645f4931dabcae7f3163e3cad",
+            "path": "DynamX/MercedesVito2010_Mine3DModel/assets/dynamxmod/models/obj/car/texture/vito_black.png"
+          }
+        },
+        {
+          "id": "vito_blue.png",
+          "name": "vito_blue.png",
+          "type": "File",
+          "artifact": {
+            "size": 62907,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/MercedesVito2010_Mine3DModel/assets/dynamxmod/models/obj/car/texture/vito_blue.png",
+            "MD5": "b491d19b03c217910417fa303bfa6b9b",
+            "path": "DynamX/MercedesVito2010_Mine3DModel/assets/dynamxmod/models/obj/car/texture/vito_blue.png"
+          }
+        },
+        {
+          "id": "vito_green.png",
+          "name": "vito_green.png",
+          "type": "File",
+          "artifact": {
+            "size": 77510,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/MercedesVito2010_Mine3DModel/assets/dynamxmod/models/obj/car/texture/vito_green.png",
+            "MD5": "40b37e0aa4f4a2f82a5cb3dc3b1c902f",
+            "path": "DynamX/MercedesVito2010_Mine3DModel/assets/dynamxmod/models/obj/car/texture/vito_green.png"
+          }
+        },
+        {
+          "id": "vito_grey.png",
+          "name": "vito_grey.png",
+          "type": "File",
+          "artifact": {
+            "size": 53180,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/MercedesVito2010_Mine3DModel/assets/dynamxmod/models/obj/car/texture/vito_grey.png",
+            "MD5": "a7d78b569795b699e9882e9fcac1148c",
+            "path": "DynamX/MercedesVito2010_Mine3DModel/assets/dynamxmod/models/obj/car/texture/vito_grey.png"
+          }
+        },
+        {
+          "id": "vito_lightoff.png",
+          "name": "vito_lightoff.png",
+          "type": "File",
+          "artifact": {
+            "size": 4399,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/MercedesVito2010_Mine3DModel/assets/dynamxmod/models/obj/car/texture/vito_lightoff.png",
+            "MD5": "e5a0bbc63deb66fd77cd949bca11da13",
+            "path": "DynamX/MercedesVito2010_Mine3DModel/assets/dynamxmod/models/obj/car/texture/vito_lightoff.png"
+          }
+        },
+        {
+          "id": "vito_lighton.png",
+          "name": "vito_lighton.png",
+          "type": "File",
+          "artifact": {
+            "size": 6056,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/MercedesVito2010_Mine3DModel/assets/dynamxmod/models/obj/car/texture/vito_lighton.png",
+            "MD5": "b0f6910ccee9c3de8cda3e549b4330cc",
+            "path": "DynamX/MercedesVito2010_Mine3DModel/assets/dynamxmod/models/obj/car/texture/vito_lighton.png"
+          }
+        },
+        {
+          "id": "vito_plaque.png",
+          "name": "vito_plaque.png",
+          "type": "File",
+          "artifact": {
+            "size": 3874,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/MercedesVito2010_Mine3DModel/assets/dynamxmod/models/obj/car/texture/vito_plaque.png",
+            "MD5": "b766be11db28f5e9467f2ee2b4ba012a",
+            "path": "DynamX/MercedesVito2010_Mine3DModel/assets/dynamxmod/models/obj/car/texture/vito_plaque.png"
+          }
+        },
+        {
+          "id": "vito_poste.png",
+          "name": "vito_poste.png",
+          "type": "File",
+          "artifact": {
+            "size": 80586,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/MercedesVito2010_Mine3DModel/assets/dynamxmod/models/obj/car/texture/vito_poste.png",
+            "MD5": "21476f5d57fb95e9ebf1b94d89e6ea98",
+            "path": "DynamX/MercedesVito2010_Mine3DModel/assets/dynamxmod/models/obj/car/texture/vito_poste.png"
+          }
+        },
+        {
+          "id": "vito_red.png",
+          "name": "vito_red.png",
+          "type": "File",
+          "artifact": {
+            "size": 66236,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/MercedesVito2010_Mine3DModel/assets/dynamxmod/models/obj/car/texture/vito_red.png",
+            "MD5": "c28eabd10404b0719a309c3c296a1349",
+            "path": "DynamX/MercedesVito2010_Mine3DModel/assets/dynamxmod/models/obj/car/texture/vito_red.png"
+          }
+        },
+        {
+          "id": "vito_secondaire.png",
+          "name": "vito_secondaire.png",
+          "type": "File",
+          "artifact": {
+            "size": 52615,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/MercedesVito2010_Mine3DModel/assets/dynamxmod/models/obj/car/texture/vito_secondaire.png",
+            "MD5": "54689e464195e6e71b41b85e7ea196b7",
+            "path": "DynamX/MercedesVito2010_Mine3DModel/assets/dynamxmod/models/obj/car/texture/vito_secondaire.png"
+          }
+        },
+        {
+          "id": "vito_white.png",
+          "name": "vito_white.png",
+          "type": "File",
+          "artifact": {
+            "size": 55166,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/MercedesVito2010_Mine3DModel/assets/dynamxmod/models/obj/car/texture/vito_white.png",
+            "MD5": "c66c533ac279eb2bcb9332366dc7ada9",
+            "path": "DynamX/MercedesVito2010_Mine3DModel/assets/dynamxmod/models/obj/car/texture/vito_white.png"
+          }
+        },
+        {
+          "id": "ext_idle.ogg",
+          "name": "ext_idle.ogg",
+          "type": "File",
+          "artifact": {
+            "size": 22514,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/MercedesVito2010_Mine3DModel/assets/dynamxmod/sounds/ext_idle.ogg",
+            "MD5": "dd72569150ed2415f3f8460c46e6bd91",
+            "path": "DynamX/MercedesVito2010_Mine3DModel/assets/dynamxmod/sounds/ext_idle.ogg"
+          }
+        },
+        {
+          "id": "car.ogg",
+          "name": "car.ogg",
+          "type": "File",
+          "artifact": {
+            "size": 10898,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/MercedesVito2010_Mine3DModel/assets/dynamxmod/sounds/horn/car.ogg",
+            "MD5": "774d6142dc9040f7e426eeba3120be92",
+            "path": "DynamX/MercedesVito2010_Mine3DModel/assets/dynamxmod/sounds/horn/car.ogg"
+          }
+        },
+        {
+          "id": "int_idle.ogg",
+          "name": "int_idle.ogg",
+          "type": "File",
+          "artifact": {
+            "size": 22240,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/MercedesVito2010_Mine3DModel/assets/dynamxmod/sounds/int_idle.ogg",
+            "MD5": "3d59b5cb450b0a743f7f7b17cbf64524",
+            "path": "DynamX/MercedesVito2010_Mine3DModel/assets/dynamxmod/sounds/int_idle.ogg"
+          }
+        },
+        {
+          "id": "starting.ogg",
+          "name": "starting.ogg",
+          "type": "File",
+          "artifact": {
+            "size": 14851,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/MercedesVito2010_Mine3DModel/assets/dynamxmod/sounds/starting.ogg",
+            "MD5": "e6b758f068bfe00e6e83518e1f35c62a",
+            "path": "DynamX/MercedesVito2010_Mine3DModel/assets/dynamxmod/sounds/starting.ogg"
+          }
+        },
+        {
+          "id": "MpsRepositories.dnx",
+          "name": "MpsRepositories.dnx",
+          "type": "File",
+          "artifact": {
+            "size": 114,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/MercedesVito2010_Mine3DModel/MpsRepositories.dnx",
+            "MD5": "8ac700789f189014fa5de6046061c97e",
+            "path": "DynamX/MercedesVito2010_Mine3DModel/MpsRepositories.dnx"
+          }
+        },
+        {
+          "id": "PackFiles.jar",
+          "name": "PackFiles.jar",
+          "type": "File",
+          "artifact": {
+            "size": 3372581,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/MercedesVito2010_Mine3DModel/PackFiles.jar",
+            "MD5": "41eb0b4737ee8babc5d761f574b5f106",
+            "path": "DynamX/MercedesVito2010_Mine3DModel/PackFiles.jar"
+          }
+        },
+        {
+          "id": "pack_info.dynx",
+          "name": "pack_info.dynx",
+          "type": "File",
+          "artifact": {
+            "size": 78,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/MercedesVito2010_Mine3DModel/pack_info.dynx",
+            "MD5": "383c1e857fd1cde1b03ddbc6ea68a77f",
+            "path": "DynamX/MercedesVito2010_Mine3DModel/pack_info.dynx"
+          }
+        },
+        {
+          "id": "engine_mercedesvito2010.dynx",
+          "name": "engine_mercedesvito2010.dynx",
+          "type": "File",
+          "artifact": {
+            "size": 816,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/MercedesVito2010_Mine3DModel/vehicle/engine_mercedesvito2010.dynx",
+            "MD5": "68027ca7a47c976e3d08278d6a7ca838",
+            "path": "DynamX/MercedesVito2010_Mine3DModel/vehicle/engine_mercedesvito2010.dynx"
+          }
+        },
+        {
+          "id": "sounds_mercedesvito2010.dynx",
+          "name": "sounds_mercedesvito2010.dynx",
+          "type": "File",
+          "artifact": {
+            "size": 286,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/MercedesVito2010_Mine3DModel/vehicle/sounds_mercedesvito2010.dynx",
+            "MD5": "03d358dda01ca35506ca1f99a285318f",
+            "path": "DynamX/MercedesVito2010_Mine3DModel/vehicle/sounds_mercedesvito2010.dynx"
+          }
+        },
+        {
+          "id": "vehicle_mercedesvito2010.dynx",
+          "name": "vehicle_mercedesvito2010.dynx",
+          "type": "File",
+          "artifact": {
+            "size": 3304,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/MercedesVito2010_Mine3DModel/vehicle/vehicle_mercedesvito2010.dynx",
+            "MD5": "451f46b21b801c250613a089247158f3",
+            "path": "DynamX/MercedesVito2010_Mine3DModel/vehicle/vehicle_mercedesvito2010.dynx"
+          }
+        },
+        {
+          "id": "wheel_mercedesvito2010.dynx",
+          "name": "wheel_mercedesvito2010.dynx",
+          "type": "File",
+          "artifact": {
+            "size": 278,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/MercedesVito2010_Mine3DModel/vehicle/wheel_mercedesvito2010.dynx",
+            "MD5": "2dd7e82bdc8e47a1b413aa5e5e38d1d3",
+            "path": "DynamX/MercedesVito2010_Mine3DModel/vehicle/wheel_mercedesvito2010.dynx"
+          }
+        },
+        {
+          "id": "armor_pm_bas.dynx",
+          "name": "armor_pm_bas.dynx",
+          "type": "File",
+          "artifact": {
+            "size": 220,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/armors/armor_pm_bas.dynx",
+            "MD5": "5a7beb85a80f3454c4f9a5ad76e0f429",
+            "path": "DynamX/PoliceMunicipaleSlayd/armors/armor_pm_bas.dynx"
+          }
+        },
+        {
+          "id": "armor_pm_calot.dynx",
+          "name": "armor_pm_calot.dynx",
+          "type": "File",
+          "artifact": {
+            "size": 456,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/armors/armor_pm_calot.dynx",
+            "MD5": "803c68b907ea6955ac6adb8705f0f297",
+            "path": "DynamX/PoliceMunicipaleSlayd/armors/armor_pm_calot.dynx"
+          }
+        },
+        {
+          "id": "armor_pm_polocourt.dynx",
+          "name": "armor_pm_polocourt.dynx",
+          "type": "File",
+          "artifact": {
+            "size": 529,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/armors/armor_pm_polocourt.dynx",
+            "MD5": "66da12c8687e0fe27d9acb13e4a97035",
+            "path": "DynamX/PoliceMunicipaleSlayd/armors/armor_pm_polocourt.dynx"
+          }
+        },
+        {
+          "id": "armor_pm_polocourt_blanc.dynx",
+          "name": "armor_pm_polocourt_blanc.dynx",
+          "type": "File",
+          "artifact": {
+            "size": 541,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/armors/armor_pm_polocourt_blanc.dynx",
+            "MD5": "d240176cb05525b27dd172e57ee7cb7e",
+            "path": "DynamX/PoliceMunicipaleSlayd/armors/armor_pm_polocourt_blanc.dynx"
+          }
+        },
+        {
+          "id": "armor_pm_polocourt_blanc_gj.dynx",
+          "name": "armor_pm_polocourt_blanc_gj.dynx",
+          "type": "File",
+          "artifact": {
+            "size": 260,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/armors/armor_pm_polocourt_blanc_gj.dynx",
+            "MD5": "1bccd0cbd1ac7dac12383a450ef1ed58",
+            "path": "DynamX/PoliceMunicipaleSlayd/armors/armor_pm_polocourt_blanc_gj.dynx"
+          }
+        },
+        {
+          "id": "armor_pm_polocourt_blanc_gpb.dynx",
+          "name": "armor_pm_polocourt_blanc_gpb.dynx",
+          "type": "File",
+          "artifact": {
+            "size": 567,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/armors/armor_pm_polocourt_blanc_gpb.dynx",
+            "MD5": "743ac0f0cdef06f3564cb4a2380fc94f",
+            "path": "DynamX/PoliceMunicipaleSlayd/armors/armor_pm_polocourt_blanc_gpb.dynx"
+          }
+        },
+        {
+          "id": "armor_pm_polocourt_gj.dynx",
+          "name": "armor_pm_polocourt_gj.dynx",
+          "type": "File",
+          "artifact": {
+            "size": 247,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/armors/armor_pm_polocourt_gj.dynx",
+            "MD5": "434755c34184e01b4bce733364c7005a",
+            "path": "DynamX/PoliceMunicipaleSlayd/armors/armor_pm_polocourt_gj.dynx"
+          }
+        },
+        {
+          "id": "armor_pm_polocourt_gpb.dynx",
+          "name": "armor_pm_polocourt_gpb.dynx",
+          "type": "File",
+          "artifact": {
+            "size": 555,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/armors/armor_pm_polocourt_gpb.dynx",
+            "MD5": "79f3432148709539c240fb9144f76a0f",
+            "path": "DynamX/PoliceMunicipaleSlayd/armors/armor_pm_polocourt_gpb.dynx"
+          }
+        },
+        {
+          "id": "armor_pm_pololong.dynx",
+          "name": "armor_pm_pololong.dynx",
+          "type": "File",
+          "artifact": {
+            "size": 528,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/armors/armor_pm_pololong.dynx",
+            "MD5": "573fe697849ed552b60babb1d0b57073",
+            "path": "DynamX/PoliceMunicipaleSlayd/armors/armor_pm_pololong.dynx"
+          }
+        },
+        {
+          "id": "armor_pm_pololong_blanc.dynx",
+          "name": "armor_pm_pololong_blanc.dynx",
+          "type": "File",
+          "artifact": {
+            "size": 540,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/armors/armor_pm_pololong_blanc.dynx",
+            "MD5": "acfecdb739255ba75e7a36874455c597",
+            "path": "DynamX/PoliceMunicipaleSlayd/armors/armor_pm_pololong_blanc.dynx"
+          }
+        },
+        {
+          "id": "armor_pm_pololong_blanc_gj.dynx",
+          "name": "armor_pm_pololong_blanc_gj.dynx",
+          "type": "File",
+          "artifact": {
+            "size": 259,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/armors/armor_pm_pololong_blanc_gj.dynx",
+            "MD5": "af231db39f4dd83e72c057bbfb305e1a",
+            "path": "DynamX/PoliceMunicipaleSlayd/armors/armor_pm_pololong_blanc_gj.dynx"
+          }
+        },
+        {
+          "id": "armor_pm_pololong_blanc_gpb.dynx",
+          "name": "armor_pm_pololong_blanc_gpb.dynx",
+          "type": "File",
+          "artifact": {
+            "size": 566,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/armors/armor_pm_pololong_blanc_gpb.dynx",
+            "MD5": "5fb855b151faa7cef0a5a429905da0a6",
+            "path": "DynamX/PoliceMunicipaleSlayd/armors/armor_pm_pololong_blanc_gpb.dynx"
+          }
+        },
+        {
+          "id": "armor_pm_pololong_gj.dynx",
+          "name": "armor_pm_pololong_gj.dynx",
+          "type": "File",
+          "artifact": {
+            "size": 246,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/armors/armor_pm_pololong_gj.dynx",
+            "MD5": "4eafb56985f4313e9e00c4ee14116e37",
+            "path": "DynamX/PoliceMunicipaleSlayd/armors/armor_pm_pololong_gj.dynx"
+          }
+        },
+        {
+          "id": "armor_pm_pololong_gpb.dynx",
+          "name": "armor_pm_pololong_gpb.dynx",
+          "type": "File",
+          "artifact": {
+            "size": 554,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/armors/armor_pm_pololong_gpb.dynx",
+            "MD5": "4403da4e4a3092a41cc5fc7da1fa15cc",
+            "path": "DynamX/PoliceMunicipaleSlayd/armors/armor_pm_pololong_gpb.dynx"
+          }
+        },
+        {
+          "id": "en_US.lang",
+          "name": "en_US.lang",
+          "type": "File",
+          "artifact": {
+            "size": 23531,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/lang/en_US.lang",
+            "MD5": "4169480dea3c2e3627f9dae5c0d9126b",
+            "path": "DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/lang/en_US.lang"
+          }
+        },
+        {
+          "id": "pm_bas.mtl",
+          "name": "pm_bas.mtl",
+          "type": "File",
+          "artifact": {
+            "size": 244,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/pm_bas.mtl",
+            "MD5": "575a3b8fe9dd207448b6f7fec7a471b0",
+            "path": "DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/pm_bas.mtl"
+          }
+        },
+        {
+          "id": "pm_calot.mtl",
+          "name": "pm_calot.mtl",
+          "type": "File",
+          "artifact": {
+            "size": 1483,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/pm_calot.mtl",
+            "MD5": "52538b7801db2448099044bf06def136",
+            "path": "DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/pm_calot.mtl"
+          }
+        },
+        {
+          "id": "pm_polocourt.mtl",
+          "name": "pm_polocourt.mtl",
+          "type": "File",
+          "artifact": {
+            "size": 1859,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/pm_polocourt.mtl",
+            "MD5": "4e4d90804b74a3354dba011c7f09d1c2",
+            "path": "DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/pm_polocourt.mtl"
+          }
+        },
+        {
+          "id": "pm_polocourt_blanc.mtl",
+          "name": "pm_polocourt_blanc.mtl",
+          "type": "File",
+          "artifact": {
+            "size": 1868,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/pm_polocourt_blanc.mtl",
+            "MD5": "6d081356456e96f4b8642bf8317f37dc",
+            "path": "DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/pm_polocourt_blanc.mtl"
+          }
+        },
+        {
+          "id": "pm_polocourt_blanc_gj.mtl",
+          "name": "pm_polocourt_blanc_gj.mtl",
+          "type": "File",
+          "artifact": {
+            "size": 1316,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/pm_polocourt_blanc_gj.mtl",
+            "MD5": "0a5c17171a5d8a10f74511e055a47dec",
+            "path": "DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/pm_polocourt_blanc_gj.mtl"
+          }
+        },
+        {
+          "id": "pm_polocourt_blanc_gpb.mtl",
+          "name": "pm_polocourt_blanc_gpb.mtl",
+          "type": "File",
+          "artifact": {
+            "size": 3500,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/pm_polocourt_blanc_gpb.mtl",
+            "MD5": "b4e14025a1afd8c4c57fe1de9d93b189",
+            "path": "DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/pm_polocourt_blanc_gpb.mtl"
+          }
+        },
+        {
+          "id": "pm_polocourt_gj.mtl",
+          "name": "pm_polocourt_gj.mtl",
+          "type": "File",
+          "artifact": {
+            "size": 1291,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/pm_polocourt_gj.mtl",
+            "MD5": "adfdeffeeb4545a3f8d7dcb92001af3a",
+            "path": "DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/pm_polocourt_gj.mtl"
+          }
+        },
+        {
+          "id": "pm_polocourt_gpb.mtl",
+          "name": "pm_polocourt_gpb.mtl",
+          "type": "File",
+          "artifact": {
+            "size": 3126,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/pm_polocourt_gpb.mtl",
+            "MD5": "66feb3a05cce115be55d53f12ac95670",
+            "path": "DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/pm_polocourt_gpb.mtl"
+          }
+        },
+        {
+          "id": "pm_pololong.mtl",
+          "name": "pm_pololong.mtl",
+          "type": "File",
+          "artifact": {
+            "size": 1851,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/pm_pololong.mtl",
+            "MD5": "3db16b42714f2f8b37a787a9106fcf8a",
+            "path": "DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/pm_pololong.mtl"
+          }
+        },
+        {
+          "id": "pm_pololong_blanc.mtl",
+          "name": "pm_pololong_blanc.mtl",
+          "type": "File",
+          "artifact": {
+            "size": 1859,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/pm_pololong_blanc.mtl",
+            "MD5": "e63de596c16aa8b0b62adf8a7833618a",
+            "path": "DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/pm_pololong_blanc.mtl"
+          }
+        },
+        {
+          "id": "pm_pololong_blanc_gj.mtl",
+          "name": "pm_pololong_blanc_gj.mtl",
+          "type": "File",
+          "artifact": {
+            "size": 1505,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/pm_pololong_blanc_gj.mtl",
+            "MD5": "535fc5233f44999ab3f33efce9003e0c",
+            "path": "DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/pm_pololong_blanc_gj.mtl"
+          }
+        },
+        {
+          "id": "pm_pololong_blanc_gpb.mtl",
+          "name": "pm_pololong_blanc_gpb.mtl",
+          "type": "File",
+          "artifact": {
+            "size": 3680,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/pm_pololong_blanc_gpb.mtl",
+            "MD5": "54872ede1e4c484b01b562ff9d6c6178",
+            "path": "DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/pm_pololong_blanc_gpb.mtl"
+          }
+        },
+        {
+          "id": "pm_pololong_gj.mtl",
+          "name": "pm_pololong_gj.mtl",
+          "type": "File",
+          "artifact": {
+            "size": 1099,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/pm_pololong_gj.mtl",
+            "MD5": "62905786fa9654fefa978e4d08b1d8ad",
+            "path": "DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/pm_pololong_gj.mtl"
+          }
+        },
+        {
+          "id": "pm_pololong_gpb.mtl",
+          "name": "pm_pololong_gpb.mtl",
+          "type": "File",
+          "artifact": {
+            "size": 2208,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/pm_pololong_gpb.mtl",
+            "MD5": "d29cd7f7f593d3bb3e3d476696b15b90",
+            "path": "DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/pm_pololong_gpb.mtl"
+          }
+        },
+        {
+          "id": "pm_brigadier.png",
+          "name": "pm_brigadier.png",
+          "type": "File",
+          "artifact": {
+            "size": 16318,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/texture/grade_pm/pm_brigadier.png",
+            "MD5": "ed3bc8f2d4572661eda5f77c6451a533",
+            "path": "DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/texture/grade_pm/pm_brigadier.png"
+          }
+        },
+        {
+          "id": "pm_brigadier_chef.png",
+          "name": "pm_brigadier_chef.png",
+          "type": "File",
+          "artifact": {
+            "size": 39751,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/texture/grade_pm/pm_brigadier_chef.png",
+            "MD5": "318e6676746537b60dc7e68fe7ac38e0",
+            "path": "DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/texture/grade_pm/pm_brigadier_chef.png"
+          }
+        },
+        {
+          "id": "pm_brigadier_chef_principal.png",
+          "name": "pm_brigadier_chef_principal.png",
+          "type": "File",
+          "artifact": {
+            "size": 16674,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/texture/grade_pm/pm_brigadier_chef_principal.png",
+            "MD5": "59042c24e2c1d5eb11bf8ac464856a0d",
+            "path": "DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/texture/grade_pm/pm_brigadier_chef_principal.png"
+          }
+        },
+        {
+          "id": "pm_chef_de_police.png",
+          "name": "pm_chef_de_police.png",
+          "type": "File",
+          "artifact": {
+            "size": 16840,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/texture/grade_pm/pm_chef_de_police.png",
+            "MD5": "a1441167d8312fd446f3d9ce0dc3acdb",
+            "path": "DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/texture/grade_pm/pm_chef_de_police.png"
+          }
+        },
+        {
+          "id": "pm_chef_de_service_classe_exceptionnelle.png",
+          "name": "pm_chef_de_service_classe_exceptionnelle.png",
+          "type": "File",
+          "artifact": {
+            "size": 16158,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/texture/grade_pm/pm_chef_de_service_classe_exceptionnelle.png",
+            "MD5": "f9e8f164f1b12b373ea0ba70f66e4dd0",
+            "path": "DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/texture/grade_pm/pm_chef_de_service_classe_exceptionnelle.png"
+          }
+        },
+        {
+          "id": "pm_chef_de_service_classe_normale.png",
+          "name": "pm_chef_de_service_classe_normale.png",
+          "type": "File",
+          "artifact": {
+            "size": 16697,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/texture/grade_pm/pm_chef_de_service_classe_normale.png",
+            "MD5": "f5e22e47de4dae873753ca75237a7083",
+            "path": "DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/texture/grade_pm/pm_chef_de_service_classe_normale.png"
+          }
+        },
+        {
+          "id": "pm_chef_de_service_classe_superieure.png",
+          "name": "pm_chef_de_service_classe_superieure.png",
+          "type": "File",
+          "artifact": {
+            "size": 17166,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/texture/grade_pm/pm_chef_de_service_classe_superieure.png",
+            "MD5": "c1d45be54dbb74531db876ef1033490b",
+            "path": "DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/texture/grade_pm/pm_chef_de_service_classe_superieure.png"
+          }
+        },
+        {
+          "id": "pm_chef_de_service_classe_supérieure.png",
+          "name": "pm_chef_de_service_classe_supérieure.png",
+          "type": "File",
+          "artifact": {
+            "size": 17166,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/texture/grade_pm/pm_chef_de_service_classe_sup%C3%A9rieure.png",
+            "MD5": "c1d45be54dbb74531db876ef1033490b",
+            "path": "DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/texture/grade_pm/pm_chef_de_service_classe_supérieure.png"
+          }
+        },
+        {
+          "id": "pm_chef_de_service_stagiaire.png",
+          "name": "pm_chef_de_service_stagiaire.png",
+          "type": "File",
+          "artifact": {
+            "size": 15826,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/texture/grade_pm/pm_chef_de_service_stagiaire.png",
+            "MD5": "06493307d88229601d0375a2ac2af2af",
+            "path": "DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/texture/grade_pm/pm_chef_de_service_stagiaire.png"
+          }
+        },
+        {
+          "id": "pm_directeur.png",
+          "name": "pm_directeur.png",
+          "type": "File",
+          "artifact": {
+            "size": 17812,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/texture/grade_pm/pm_directeur.png",
+            "MD5": "f790e10404011537ce065f3d07075377",
+            "path": "DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/texture/grade_pm/pm_directeur.png"
+          }
+        },
+        {
+          "id": "pm_directeur_stagiaire.png",
+          "name": "pm_directeur_stagiaire.png",
+          "type": "File",
+          "artifact": {
+            "size": 18000,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/texture/grade_pm/pm_directeur_stagiaire.png",
+            "MD5": "624c04ea53aa9828206f42e8e9569e15",
+            "path": "DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/texture/grade_pm/pm_directeur_stagiaire.png"
+          }
+        },
+        {
+          "id": "pm_gardien_principal.png",
+          "name": "pm_gardien_principal.png",
+          "type": "File",
+          "artifact": {
+            "size": 18515,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/texture/grade_pm/pm_gardien_principal.png",
+            "MD5": "2ae484316e3cdbba701173d298081783",
+            "path": "DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/texture/grade_pm/pm_gardien_principal.png"
+          }
+        },
+        {
+          "id": "pm_gardien_stagiaire.png",
+          "name": "pm_gardien_stagiaire.png",
+          "type": "File",
+          "artifact": {
+            "size": 17268,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/texture/grade_pm/pm_gardien_stagiaire.png",
+            "MD5": "d7cedce1f03d169c2fa6b15460ee7873",
+            "path": "DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/texture/grade_pm/pm_gardien_stagiaire.png"
+          }
+        },
+        {
+          "id": "pm_gardien_titulaire.png",
+          "name": "pm_gardien_titulaire.png",
+          "type": "File",
+          "artifact": {
+            "size": 18461,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/texture/grade_pm/pm_gardien_titulaire.png",
+            "MD5": "bcf6f6e59ea1e5009fb86ce4bddbe41f",
+            "path": "DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/texture/grade_pm/pm_gardien_titulaire.png"
+          }
+        },
+        {
+          "id": "pm_calot.png",
+          "name": "pm_calot.png",
+          "type": "File",
+          "artifact": {
+            "size": 34147,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/texture/pm_calot.png",
+            "MD5": "96b7c188f0434c941fca274e0f6b420d",
+            "path": "DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/texture/pm_calot.png"
+          }
+        },
+        {
+          "id": "pm_gilet_patch.png",
+          "name": "pm_gilet_patch.png",
+          "type": "File",
+          "artifact": {
+            "size": 15696,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/texture/pm_gilet_patch.png",
+            "MD5": "aa9f9cec307773b025a698aed9215757",
+            "path": "DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/texture/pm_gilet_patch.png"
+          }
+        },
+        {
+          "id": "pm_gj.png",
+          "name": "pm_gj.png",
+          "type": "File",
+          "artifact": {
+            "size": 72615,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/texture/pm_gj.png",
+            "MD5": "83d2ec85d2b03862fd52c151e9c96b04",
+            "path": "DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/texture/pm_gj.png"
+          }
+        },
+        {
+          "id": "pm_gj_texte.png",
+          "name": "pm_gj_texte.png",
+          "type": "File",
+          "artifact": {
+            "size": 4056,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/texture/pm_gj_texte.png",
+            "MD5": "a6088be70c62ba0f1470d3725cf3c60a",
+            "path": "DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/texture/pm_gj_texte.png"
+          }
+        },
+        {
+          "id": "pm_gpb.png",
+          "name": "pm_gpb.png",
+          "type": "File",
+          "artifact": {
+            "size": 46308,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/texture/pm_gpb.png",
+            "MD5": "8f237e86cb0c93127d0c02d7f0afef14",
+            "path": "DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/texture/pm_gpb.png"
+          }
+        },
+        {
+          "id": "pm_logo.png",
+          "name": "pm_logo.png",
+          "type": "File",
+          "artifact": {
+            "size": 85766,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/texture/pm_logo.png",
+            "MD5": "96f3634e70108d982dea4c45414b95da",
+            "path": "DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/texture/pm_logo.png"
+          }
+        },
+        {
+          "id": "pm_pantalon.png",
+          "name": "pm_pantalon.png",
+          "type": "File",
+          "artifact": {
+            "size": 199993,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/texture/pm_pantalon.png",
+            "MD5": "56a8c0054f5730216b787a49ecf03079",
+            "path": "DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/texture/pm_pantalon.png"
+          }
+        },
+        {
+          "id": "pm_polo.png",
+          "name": "pm_polo.png",
+          "type": "File",
+          "artifact": {
+            "size": 238850,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/texture/pm_polo.png",
+            "MD5": "da4aa1bdf2ad2594d51b2844928b6fc7",
+            "path": "DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/texture/pm_polo.png"
+          }
+        },
+        {
+          "id": "pm_polo_blanc.png",
+          "name": "pm_polo_blanc.png",
+          "type": "File",
+          "artifact": {
+            "size": 121035,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/texture/pm_polo_blanc.png",
+            "MD5": "8ea255f1a60a527ebf3ca2ead45afcc8",
+            "path": "DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/texture/pm_polo_blanc.png"
+          }
+        },
+        {
+          "id": "pm_text.png",
+          "name": "pm_text.png",
+          "type": "File",
+          "artifact": {
+            "size": 10346,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/texture/pm_text.png",
+            "MD5": "5e6f78dce91bd8a0ba0ff6dbb1a13760",
+            "path": "DynamX/PoliceMunicipaleSlayd/assets/dynamxmod/models/obj/tenue/texture/pm_text.png"
+          }
+        },
+        {
+          "id": "MpsRepositories.dnx",
+          "name": "MpsRepositories.dnx",
+          "type": "File",
+          "artifact": {
+            "size": 114,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/MpsRepositories.dnx",
+            "MD5": "655d91416354f74f34e59bc6601d40ce",
+            "path": "DynamX/PoliceMunicipaleSlayd/MpsRepositories.dnx"
+          }
+        },
+        {
+          "id": "PackFiles.jar",
+          "name": "PackFiles.jar",
+          "type": "File",
+          "artifact": {
+            "size": 3460631,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/PackFiles.jar",
+            "MD5": "bf7e6ce80882f114f31eaf03dad2f9c2",
+            "path": "DynamX/PoliceMunicipaleSlayd/PackFiles.jar"
+          }
+        },
+        {
+          "id": "pack_info.dynx",
+          "name": "pack_info.dynx",
+          "type": "File",
+          "artifact": {
+            "size": 78,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PoliceMunicipaleSlayd/pack_info.dynx",
+            "MD5": "04d26c347db1f99dbc9f842a170a3bfa",
+            "path": "DynamX/PoliceMunicipaleSlayd/pack_info.dynx"
+          }
+        },
+        {
+          "id": "badge.png",
+          "name": "badge.png",
+          "type": "File",
+          "artifact": {
+            "size": 1682,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PolicePack/assets/dynamxmod/models/obj/police/badge.png",
+            "MD5": "a614291292f2ef4c54c84485355b7dad",
+            "path": "DynamX/PolicePack/assets/dynamxmod/models/obj/police/badge.png"
+          }
+        },
+        {
+          "id": "beacon_off.png",
+          "name": "beacon_off.png",
+          "type": "File",
+          "artifact": {
+            "size": 78,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PolicePack/assets/dynamxmod/models/obj/police/beacon_off.png",
+            "MD5": "5b00c05fd9745bb555d4cf245c74cec3",
+            "path": "DynamX/PolicePack/assets/dynamxmod/models/obj/police/beacon_off.png"
+          }
+        },
+        {
+          "id": "beacon_on.png",
+          "name": "beacon_on.png",
+          "type": "File",
+          "artifact": {
+            "size": 79,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PolicePack/assets/dynamxmod/models/obj/police/beacon_on.png",
+            "MD5": "1b7228f0d76f08197dce945187da4659",
+            "path": "DynamX/PolicePack/assets/dynamxmod/models/obj/police/beacon_on.png"
+          }
+        },
+        {
+          "id": "black.png",
+          "name": "black.png",
+          "type": "File",
+          "artifact": {
+            "size": 78,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PolicePack/assets/dynamxmod/models/obj/police/black.png",
+            "MD5": "0bb824a0fb1e2ebf28ca1df9b70f4ee2",
+            "path": "DynamX/PolicePack/assets/dynamxmod/models/obj/police/black.png"
+          }
+        },
+        {
+          "id": "blue.png",
+          "name": "blue.png",
+          "type": "File",
+          "artifact": {
+            "size": 78,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PolicePack/assets/dynamxmod/models/obj/police/blue.png",
+            "MD5": "93016b8fdc8c792180c4024d7b8ef0f7",
+            "path": "DynamX/PolicePack/assets/dynamxmod/models/obj/police/blue.png"
+          }
+        },
+        {
+          "id": "chrome.png",
+          "name": "chrome.png",
+          "type": "File",
+          "artifact": {
+            "size": 79,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PolicePack/assets/dynamxmod/models/obj/police/chrome.png",
+            "MD5": "76f511e0aca06686a7a55099f468fe2f",
+            "path": "DynamX/PolicePack/assets/dynamxmod/models/obj/police/chrome.png"
+          }
+        },
+        {
+          "id": "dark.png",
+          "name": "dark.png",
+          "type": "File",
+          "artifact": {
+            "size": 78,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PolicePack/assets/dynamxmod/models/obj/police/dark.png",
+            "MD5": "643d019af86ea7b49bab408c05333401",
+            "path": "DynamX/PolicePack/assets/dynamxmod/models/obj/police/dark.png"
+          }
+        },
+        {
+          "id": "glass.png",
+          "name": "glass.png",
+          "type": "File",
+          "artifact": {
+            "size": 79,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PolicePack/assets/dynamxmod/models/obj/police/glass.png",
+            "MD5": "3edf19351fb1e914f7b0def0f3d08d75",
+            "path": "DynamX/PolicePack/assets/dynamxmod/models/obj/police/glass.png"
+          }
+        },
+        {
+          "id": "head_off.png",
+          "name": "head_off.png",
+          "type": "File",
+          "artifact": {
+            "size": 79,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PolicePack/assets/dynamxmod/models/obj/police/head_off.png",
+            "MD5": "9ff6bcf6c03903e9840603cdf214dc2d",
+            "path": "DynamX/PolicePack/assets/dynamxmod/models/obj/police/head_off.png"
+          }
+        },
+        {
+          "id": "head_on.png",
+          "name": "head_on.png",
+          "type": "File",
+          "artifact": {
+            "size": 79,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PolicePack/assets/dynamxmod/models/obj/police/head_on.png",
+            "MD5": "3b0ec1d3cdfb6617405df9bb48bdd0d2",
+            "path": "DynamX/PolicePack/assets/dynamxmod/models/obj/police/head_on.png"
+          }
+        },
+        {
+          "id": "hood.png",
+          "name": "hood.png",
+          "type": "File",
+          "artifact": {
+            "size": 3485,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PolicePack/assets/dynamxmod/models/obj/police/hood.png",
+            "MD5": "938714c40d433d6a2b60e1053722bcad",
+            "path": "DynamX/PolicePack/assets/dynamxmod/models/obj/police/hood.png"
+          }
+        },
+        {
+          "id": "police.mtl",
+          "name": "police.mtl",
+          "type": "File",
+          "artifact": {
+            "size": 874,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PolicePack/assets/dynamxmod/models/obj/police/police.mtl",
+            "MD5": "58cb70b73740fd9277eb499e6e75b4f7",
+            "path": "DynamX/PolicePack/assets/dynamxmod/models/obj/police/police.mtl"
+          }
+        },
+        {
+          "id": "police.obj",
+          "name": "police.obj",
+          "type": "File",
+          "artifact": {
+            "size": 550091,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PolicePack/assets/dynamxmod/models/obj/police/police.obj",
+            "MD5": "3dc9b1164c2e399c00e5ad2aa4c6137c",
+            "path": "DynamX/PolicePack/assets/dynamxmod/models/obj/police/police.obj"
+          }
+        },
+        {
+          "id": "rear.png",
+          "name": "rear.png",
+          "type": "File",
+          "artifact": {
+            "size": 2704,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PolicePack/assets/dynamxmod/models/obj/police/rear.png",
+            "MD5": "3a88f4c170ed8b6cd1777468bfbb4ec5",
+            "path": "DynamX/PolicePack/assets/dynamxmod/models/obj/police/rear.png"
+          }
+        },
+        {
+          "id": "red.png",
+          "name": "red.png",
+          "type": "File",
+          "artifact": {
+            "size": 79,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PolicePack/assets/dynamxmod/models/obj/police/red.png",
+            "MD5": "71ed0f26507cb79ad624c62979b4b458",
+            "path": "DynamX/PolicePack/assets/dynamxmod/models/obj/police/red.png"
+          }
+        },
+        {
+          "id": "rev_off.png",
+          "name": "rev_off.png",
+          "type": "File",
+          "artifact": {
+            "size": 79,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PolicePack/assets/dynamxmod/models/obj/police/rev_off.png",
+            "MD5": "5488debcaf7860198ff68fc98be50fc3",
+            "path": "DynamX/PolicePack/assets/dynamxmod/models/obj/police/rev_off.png"
+          }
+        },
+        {
+          "id": "rev_on.png",
+          "name": "rev_on.png",
+          "type": "File",
+          "artifact": {
+            "size": 79,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PolicePack/assets/dynamxmod/models/obj/police/rev_on.png",
+            "MD5": "02d19af73f0911bd4fc447b6ebd56cb0",
+            "path": "DynamX/PolicePack/assets/dynamxmod/models/obj/police/rev_on.png"
+          }
+        },
+        {
+          "id": "seat.png",
+          "name": "seat.png",
+          "type": "File",
+          "artifact": {
+            "size": 78,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PolicePack/assets/dynamxmod/models/obj/police/seat.png",
+            "MD5": "11a831d7040ecd3d34ce776ddfcc1544",
+            "path": "DynamX/PolicePack/assets/dynamxmod/models/obj/police/seat.png"
+          }
+        },
+        {
+          "id": "side.png",
+          "name": "side.png",
+          "type": "File",
+          "artifact": {
+            "size": 5850,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PolicePack/assets/dynamxmod/models/obj/police/side.png",
+            "MD5": "8df4a356492094b064c02ad62df12bd4",
+            "path": "DynamX/PolicePack/assets/dynamxmod/models/obj/police/side.png"
+          }
+        },
+        {
+          "id": "tail_off.png",
+          "name": "tail_off.png",
+          "type": "File",
+          "artifact": {
+            "size": 78,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PolicePack/assets/dynamxmod/models/obj/police/tail_off.png",
+            "MD5": "5ca9d46c91a3ef2c77daf23f39d099ca",
+            "path": "DynamX/PolicePack/assets/dynamxmod/models/obj/police/tail_off.png"
+          }
+        },
+        {
+          "id": "tail_on.png",
+          "name": "tail_on.png",
+          "type": "File",
+          "artifact": {
+            "size": 79,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PolicePack/assets/dynamxmod/models/obj/police/tail_on.png",
+            "MD5": "290cd0308d7713056f4a9b6e6abb6eac",
+            "path": "DynamX/PolicePack/assets/dynamxmod/models/obj/police/tail_on.png"
+          }
+        },
+        {
+          "id": "tire.png",
+          "name": "tire.png",
+          "type": "File",
+          "artifact": {
+            "size": 78,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PolicePack/assets/dynamxmod/models/obj/police/tire.png",
+            "MD5": "9a2f4127e10f2dbe64fe76dbedfc57a9",
+            "path": "DynamX/PolicePack/assets/dynamxmod/models/obj/police/tire.png"
+          }
+        },
+        {
+          "id": "turn_off.png",
+          "name": "turn_off.png",
+          "type": "File",
+          "artifact": {
+            "size": 79,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PolicePack/assets/dynamxmod/models/obj/police/turn_off.png",
+            "MD5": "32e17e69c235db9c611f172be842bc34",
+            "path": "DynamX/PolicePack/assets/dynamxmod/models/obj/police/turn_off.png"
+          }
+        },
+        {
+          "id": "turn_on.png",
+          "name": "turn_on.png",
+          "type": "File",
+          "artifact": {
+            "size": 79,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PolicePack/assets/dynamxmod/models/obj/police/turn_on.png",
+            "MD5": "7bfb5c3d6c227b1a9f569cbd46d9938c",
+            "path": "DynamX/PolicePack/assets/dynamxmod/models/obj/police/turn_on.png"
+          }
+        },
+        {
+          "id": "wheel.obj",
+          "name": "wheel.obj",
+          "type": "File",
+          "artifact": {
+            "size": 65922,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PolicePack/assets/dynamxmod/models/obj/police/wheel.obj",
+            "MD5": "0296817cc16e6dec3b3936ba0ae9efbc",
+            "path": "DynamX/PolicePack/assets/dynamxmod/models/obj/police/wheel.obj"
+          }
+        },
+        {
+          "id": "white.png",
+          "name": "white.png",
+          "type": "File",
+          "artifact": {
+            "size": 79,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PolicePack/assets/dynamxmod/models/obj/police/white.png",
+            "MD5": "8e07056f19a18995352652630805f6c5",
+            "path": "DynamX/PolicePack/assets/dynamxmod/models/obj/police/white.png"
+          }
+        },
+        {
+          "id": "yellow.png",
+          "name": "yellow.png",
+          "type": "File",
+          "artifact": {
+            "size": 79,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PolicePack/assets/dynamxmod/models/obj/police/yellow.png",
+            "MD5": "d711badef372fa059c80fd360877f271",
+            "path": "DynamX/PolicePack/assets/dynamxmod/models/obj/police/yellow.png"
+          }
+        },
+        {
+          "id": "high.ogg",
+          "name": "high.ogg",
+          "type": "File",
+          "artifact": {
+            "size": 12173,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PolicePack/assets/dynamxmod/sounds/police/high.ogg",
+            "MD5": "268cda3e2c8c0e73583976aec322d991",
+            "path": "DynamX/PolicePack/assets/dynamxmod/sounds/police/high.ogg"
+          }
+        },
+        {
+          "id": "horn.ogg",
+          "name": "horn.ogg",
+          "type": "File",
+          "artifact": {
+            "size": 5418,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PolicePack/assets/dynamxmod/sounds/police/horn.ogg",
+            "MD5": "bf49b8ec32bf7dc293d61652e23cc03c",
+            "path": "DynamX/PolicePack/assets/dynamxmod/sounds/police/horn.ogg"
+          }
+        },
+        {
+          "id": "idle.ogg",
+          "name": "idle.ogg",
+          "type": "File",
+          "artifact": {
+            "size": 12128,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PolicePack/assets/dynamxmod/sounds/police/idle.ogg",
+            "MD5": "2691eb8b6116c304b23268627144156b",
+            "path": "DynamX/PolicePack/assets/dynamxmod/sounds/police/idle.ogg"
+          }
+        },
+        {
+          "id": "low.ogg",
+          "name": "low.ogg",
+          "type": "File",
+          "artifact": {
+            "size": 12176,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PolicePack/assets/dynamxmod/sounds/police/low.ogg",
+            "MD5": "25d85d01705608d5805ca075dcc747f6",
+            "path": "DynamX/PolicePack/assets/dynamxmod/sounds/police/low.ogg"
+          }
+        },
+        {
+          "id": "siren.ogg",
+          "name": "siren.ogg",
+          "type": "File",
+          "artifact": {
+            "size": 10727,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PolicePack/assets/dynamxmod/sounds/police/siren.ogg",
+            "MD5": "02b1392a08abddc2943d02214cf5be62",
+            "path": "DynamX/PolicePack/assets/dynamxmod/sounds/police/siren.ogg"
+          }
+        },
+        {
+          "id": "start.ogg",
+          "name": "start.ogg",
+          "type": "File",
+          "artifact": {
+            "size": 13709,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PolicePack/assets/dynamxmod/sounds/police/start.ogg",
+            "MD5": "3e94f9ec192ed8a7ca54f6a273ffd2d7",
+            "path": "DynamX/PolicePack/assets/dynamxmod/sounds/police/start.ogg"
+          }
+        },
+        {
+          "id": "tick.ogg",
+          "name": "tick.ogg",
+          "type": "File",
+          "artifact": {
+            "size": 4392,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PolicePack/assets/dynamxmod/sounds/police/tick.ogg",
+            "MD5": "ee7ebb52e68ecf0e9ff70a641fafb312",
+            "path": "DynamX/PolicePack/assets/dynamxmod/sounds/police/tick.ogg"
+          }
+        },
+        {
+          "id": "LISEZMOI.txt",
+          "name": "LISEZMOI.txt",
+          "type": "File",
+          "artifact": {
+            "size": 1004,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PolicePack/LISEZMOI.txt",
+            "MD5": "e8eeaf5228105b87171f2f6977bfd6cb",
+            "path": "DynamX/PolicePack/LISEZMOI.txt"
+          }
+        },
+        {
+          "id": "pack_info.dynx",
+          "name": "pack_info.dynx",
+          "type": "File",
+          "artifact": {
+            "size": 60,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PolicePack/pack_info.dynx",
+            "MD5": "fc1e538068626b0d456edd9fb04b2f28",
+            "path": "DynamX/PolicePack/pack_info.dynx"
+          }
+        },
+        {
+          "id": "engine_police.dynx",
+          "name": "engine_police.dynx",
+          "type": "File",
+          "artifact": {
+            "size": 635,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PolicePack/police/engine_police.dynx",
+            "MD5": "f410f321ee50bb7057018560b672031f",
+            "path": "DynamX/PolicePack/police/engine_police.dynx"
+          }
+        },
+        {
+          "id": "sounds_police.dynx",
+          "name": "sounds_police.dynx",
+          "type": "File",
+          "artifact": {
+            "size": 558,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PolicePack/police/sounds_police.dynx",
+            "MD5": "4d9d4e290a4fd5530ca980b95566f89f",
+            "path": "DynamX/PolicePack/police/sounds_police.dynx"
+          }
+        },
+        {
+          "id": "vehicle_police.dynx",
+          "name": "vehicle_police.dynx",
+          "type": "File",
+          "artifact": {
+            "size": 3048,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PolicePack/police/vehicle_police.dynx",
+            "MD5": "440b0ce86f10dc8d0865fbbd33ec53c1",
+            "path": "DynamX/PolicePack/police/vehicle_police.dynx"
+          }
+        },
+        {
+          "id": "wheel_police.dynx",
+          "name": "wheel_police.dynx",
+          "type": "File",
+          "artifact": {
+            "size": 255,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PolicePack/police/wheel_police.dynx",
+            "MD5": "bb9c34761be75a508e1db427c0a90872",
+            "path": "DynamX/PolicePack/police/wheel_police.dynx"
+          }
+        },
+        {
+          "id": "Windows64ReleaseSp_18.1.0_bulletjme.dll",
+          "name": "Windows64ReleaseSp_18.1.0_bulletjme.dll",
+          "type": "File",
+          "artifact": {
+            "size": 2327552,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/Windows64ReleaseSp_18.1.0_bulletjme.dll",
+            "MD5": "fb520c983479ce79a62c686444ba96bc",
+            "path": "DynamX/Windows64ReleaseSp_18.1.0_bulletjme.dll"
+          }
         }
       ]
     }
