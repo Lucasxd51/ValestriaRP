@@ -1,0 +1,151 @@
+Name: Voiture de police
+Description: Berline police, 4 places
+Model: obj/police/police.obj
+EmptyMass: 1600
+DragCoefficient: 0.3
+CenterOfGravityOffset: 0.0 0.0 0.0
+UseComplexCollisions: false
+PlayerStandOnTop: PROGRESSIVE
+MaxVehicleSpeed: 180
+DefaultZoomLevel: 6
+CreativeTabName: Police
+DefaultEngine: PoliceFR.engine_police
+DefaultSounds: PoliceFR.sounds_police
+Shape_Body{
+    Position: 0 0 0.35
+    Scale: 0.95 2.34 0.32
+}
+Shape_Cabin{
+    Position: 0 0.4 1.0
+    Scale: 0.85 0.95 0.38
+}
+Wheel_FrontLeft{
+    AttachedWheel: PoliceFR.wheel_police
+    IsRight: false
+    Position: 0.83 -1.45 0
+    IsSteerable: true
+    MaxTurn: 0.6
+    DrivingWheel: false
+    HandBrakingWheel: false
+}
+Wheel_FrontRight{
+    AttachedWheel: PoliceFR.wheel_police
+    IsRight: true
+    Position: -0.83 -1.45 0
+    IsSteerable: true
+    MaxTurn: 0.6
+    DrivingWheel: false
+    HandBrakingWheel: false
+}
+Wheel_RearLeft{
+    AttachedWheel: PoliceFR.wheel_police
+    IsRight: false
+    Position: 0.83 1.4 0
+    IsSteerable: false
+    MaxTurn: 0
+    DrivingWheel: true
+    HandBrakingWheel: true
+}
+Wheel_RearRight{
+    AttachedWheel: PoliceFR.wheel_police
+    IsRight: true
+    Position: -0.83 1.4 0
+    IsSteerable: false
+    MaxTurn: 0
+    DrivingWheel: true
+    HandBrakingWheel: true
+}
+Seat_Driver{
+    Position: 0.45 -0.22 0.22
+    Driver: true
+    CameraPositionY: 0.5
+}
+Seat_FrontPassenger{
+    Position: -0.45 -0.22 0.22
+    Driver: false
+    CameraPositionY: 0.5
+}
+Seat_RearLeft{
+    Position: 0.45 0.72 0.22
+    Driver: false
+    CameraPositionY: 0.5
+}
+Seat_RearRight{
+    Position: -0.45 0.72 0.22
+    Driver: false
+    CameraPositionY: 0.5
+}
+SteeringWheel{
+    PartName: SteeringWheel
+    Position: 0.45 -0.66 0.66
+}
+MultiLight_turn_left{
+    PartName: turn_left
+    LightObject_l{
+        LightId: 1
+        Textures: on
+        BlinkSequenceTicks: -1 8 16
+    }
+}
+MultiLight_turn_right{
+    PartName: turn_right
+    LightObject_r{
+        LightId: 2
+        Textures: on
+        BlinkSequenceTicks: -1 8 16
+    }
+}
+MultiLight_headlight{
+    PartName: headlight
+    LightObject_head{
+        LightId: 4
+        Textures: on
+    }
+}
+MultiLight_rear_light{
+    PartName: rear_light
+    LightObject_brake{
+        LightId: 3
+        Textures: on
+    }
+    LightObject_tail{
+        LightId: 7
+        Textures: on
+    }
+}
+MultiLight_reverse_light{
+    PartName: reverse_light
+    LightObject_reverse{
+        LightId: 5
+        Textures: on
+    }
+}
+MultiLight_beacon_left{
+    PartName: beacon_left
+    LightObject_beacon{
+        LightId: 8
+        Textures: on
+        BlinkSequenceTicks: -1 2 4 6 20
+    }
+}
+MultiLight_beacon_right{
+    PartName: beacon_right
+    LightObject_beacon{
+        LightId: 8
+        Textures: on
+        BlinkSequenceTicks: 10 12 14 16 20
+    }
+}
+BasicsAddon#Op{
+    HornSound: police/horn
+    SirenSound: police/siren
+    SirenDistance: 80
+    SirenLightSource: 8
+    TurnSignalLeftLightSource: 1
+    TurnSignalRightLightSource: 2
+    BrakeLightsSource: 3
+    HeadLightsSource: 4
+    ReverseLightsSource: 5
+    BackLightsSource: 7
+    IndicatorsSound: police/tick
+}

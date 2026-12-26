@@ -1,0 +1,41 @@
+// engine_garbage_truck.dynx - valeurs Lucas (tuning)
+Power: 4000
+MaxRPM: 3500
+Braking: 5
+TurnSpeed: 0.05
+Point_0{
+    RPMPower: 800 0.6
+}
+Point_1{
+    RPMPower: 1500 0.9
+}
+Point_2{
+    RPMPower: 2500 1.0
+}
+Point_3{
+    RPMPower: 3500 1.0
+}
+Gear_0{
+    SpeedRange: 0 -15
+    RPMRange: 800 3500
+}
+Gear_1{
+    SpeedRange: -1000000 1000000
+    RPMRange: 0 3500
+}
+Gear_2{
+    SpeedRange: 0 30
+    RPMRange: 900 3000
+}
+Gear_3{
+    SpeedRange: 25 55
+    RPMRange: 2300 3400
+}
+Gear_4{
+    SpeedRange: 50 80
+    RPMRange: 2400 3500
+}
+Gear_5{
+    SpeedRange: 75 105
+    RPMRange: 2500 3500
+}

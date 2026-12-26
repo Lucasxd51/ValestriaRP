@@ -1,0 +1,12 @@
+Model: obj/police/wheel.obj
+Width: 0.26
+Radius: 0.36
+RimRadius: 0.23
+Friction: 1.5
+BrakeForce: 1000
+RollInInfluence: 1
+SuspensionRestLength: 0.2
+SuspensionStiffness: 40
+SuspensionMaxForce: 20000
+WheelDampingRelaxation: 0.45
+WheelsDampingCompression: 0.22

@@ -1,0 +1,19 @@
+INSTALLATION
+1. Copier le dossier PolicePack dans .minecraft/DynamX/ (client ET serveur).
+2. BasicsAddon dans mods/ (client ET serveur).
+3. Menu créatif > onglet Police. Après une modif : /dynamx reload_config
+
+TOUCHES (Options > Contrôles > "DynamX basics", toutes modifiables)
+Par défaut : ← → clignotants, ↓ warnings, U phares, P gyrophares, I sirène (+ gyros), K klaxon.
+Pour ta demande : mettre Beacons sur H. Éviter Q et D (direction en AZERTY).
+
+CHECKLIST EN JEU
+[ ] Aucune erreur DynamX au menu
+[ ] 4 places : conducteur, passager, arrière G, arrière D
+[ ] P : gyrophares alternés, jour et nuit ; I : sirène
+[ ] ← → ↓ : clignotants avant + arrière, warnings
+[ ] U : phares + feux arrière ; frein ; feux de recul
+[ ] Accélération, frein, marche arrière, direction, volant, suspension, roues
+
+RÉGLAGES (police/vehicle_police.dynx, format "x y z" Blender : z = hauteur, -y = avant)
+Joueur trop haut/bas : 3e valeur des Seat_. Caméra : CameraPositionY, DefaultZoomLevel.

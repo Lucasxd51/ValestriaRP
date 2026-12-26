@@ -1,0 +1,81 @@
+newmtl white
+Kd 1 1 1
+map_Kd white.png
+
+newmtl blue
+Kd 1 1 1
+map_Kd blue.png
+
+newmtl red
+Kd 1 1 1
+map_Kd red.png
+
+newmtl black
+Kd 1 1 1
+map_Kd black.png
+
+newmtl dark
+Kd 1 1 1
+map_Kd dark.png
+
+newmtl seat
+Kd 1 1 1
+map_Kd seat.png
+
+newmtl chrome
+Kd 1 1 1
+map_Kd chrome.png
+
+newmtl tire
+Kd 1 1 1
+map_Kd tire.png
+
+newmtl yellow
+Kd 1 1 1
+map_Kd yellow.png
+
+newmtl glass
+Kd 1 1 1
+map_Kd glass.png
+d 0.3
+
+newmtl beacon
+Kd 1 1 1
+map_Kd beacon_off.png
+map_Kd beacon_on.png on
+
+newmtl turn
+Kd 1 1 1
+map_Kd turn_off.png
+map_Kd turn_on.png on
+
+newmtl head
+Kd 1 1 1
+map_Kd head_off.png
+map_Kd head_on.png on
+
+newmtl tail
+Kd 1 1 1
+map_Kd tail_off.png
+map_Kd tail_on.png on
+
+newmtl rev
+Kd 1 1 1
+map_Kd rev_off.png
+map_Kd rev_on.png on
+
+newmtl side
+Kd 1 1 1
+map_Kd side.png
+
+newmtl hood
+Kd 1 1 1
+map_Kd hood.png
+
+newmtl rear
+Kd 1 1 1
+map_Kd rear.png
+
+newmtl badge
+Kd 1 1 1
+map_Kd badge.png
