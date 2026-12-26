@@ -1714,7 +1714,7 @@
           "artifact": {
             "size": 12173,
             "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PolicePack/assets/dynamxmod/sounds/police/high.ogg",
-            "MD5": "268cda3e2c8c0e73583976aec322d991",
+            "MD5": "b137fe18087972aed866b85ac84f9212",
             "path": "DynamX/PolicePack/assets/dynamxmod/sounds/police/high.ogg"
           }
         },
@@ -1725,7 +1725,7 @@
           "artifact": {
             "size": 5418,
             "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PolicePack/assets/dynamxmod/sounds/police/horn.ogg",
-            "MD5": "bf49b8ec32bf7dc293d61652e23cc03c",
+            "MD5": "f35c8c88307dceb84fc08d77e2e3bf8b",
             "path": "DynamX/PolicePack/assets/dynamxmod/sounds/police/horn.ogg"
           }
         },
@@ -1736,7 +1736,7 @@
           "artifact": {
             "size": 12128,
             "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PolicePack/assets/dynamxmod/sounds/police/idle.ogg",
-            "MD5": "2691eb8b6116c304b23268627144156b",
+            "MD5": "37c7b223f5534f0194797331759b05d5",
             "path": "DynamX/PolicePack/assets/dynamxmod/sounds/police/idle.ogg"
           }
         },
@@ -1747,7 +1747,7 @@
           "artifact": {
             "size": 12176,
             "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PolicePack/assets/dynamxmod/sounds/police/low.ogg",
-            "MD5": "25d85d01705608d5805ca075dcc747f6",
+            "MD5": "1b4819cef585c11f932346d36d117a2c",
             "path": "DynamX/PolicePack/assets/dynamxmod/sounds/police/low.ogg"
           }
         },
@@ -1758,7 +1758,7 @@
           "artifact": {
             "size": 10727,
             "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PolicePack/assets/dynamxmod/sounds/police/siren.ogg",
-            "MD5": "02b1392a08abddc2943d02214cf5be62",
+            "MD5": "0e4901fcb087f7afab3e743860af616c",
             "path": "DynamX/PolicePack/assets/dynamxmod/sounds/police/siren.ogg"
           }
         },
@@ -1769,7 +1769,7 @@
           "artifact": {
             "size": 13709,
             "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PolicePack/assets/dynamxmod/sounds/police/start.ogg",
-            "MD5": "3e94f9ec192ed8a7ca54f6a273ffd2d7",
+            "MD5": "07cb79a5ab2e0d7f110d8d9b4b40e929",
             "path": "DynamX/PolicePack/assets/dynamxmod/sounds/police/start.ogg"
           }
         },
@@ -1780,7 +1780,7 @@
           "artifact": {
             "size": 4392,
             "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PolicePack/assets/dynamxmod/sounds/police/tick.ogg",
-            "MD5": "ee7ebb52e68ecf0e9ff70a641fafb312",
+            "MD5": "2503509b92e09218df7d39004f2afa51",
             "path": "DynamX/PolicePack/assets/dynamxmod/sounds/police/tick.ogg"
           }
         },
@@ -1833,9 +1833,9 @@
           "name": "vehicle_police.dynx",
           "type": "File",
           "artifact": {
-            "size": 3048,
+            "size": 3086,
             "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/PolicePack/police/vehicle_police.dynx",
-            "MD5": "440b0ce86f10dc8d0865fbbd33ec53c1",
+            "MD5": "bbb7a4f15b0e8eced05376ce7e499cdc",
             "path": "DynamX/PolicePack/police/vehicle_police.dynx"
           }
         },
