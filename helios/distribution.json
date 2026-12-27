@@ -1849,17 +1849,6 @@
             "MD5": "bb9c34761be75a508e1db427c0a90872",
             "path": "DynamX/PolicePack/police/wheel_police.dynx"
           }
-        },
-        {
-          "id": "Windows64ReleaseSp_18.1.0_bulletjme.dll",
-          "name": "Windows64ReleaseSp_18.1.0_bulletjme.dll",
-          "type": "File",
-          "artifact": {
-            "size": 2327552,
-            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/files/DynamX/Windows64ReleaseSp_18.1.0_bulletjme.dll",
-            "MD5": "fb520c983479ce79a62c686444ba96bc",
-            "path": "DynamX/Windows64ReleaseSp_18.1.0_bulletjme.dll"
-          }
         }
       ]
     }
