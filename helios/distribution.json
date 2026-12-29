@@ -256,6 +256,136 @@
           ]
         },
         {
+          "id": "fr.aym:sqript:1.3.0@jar",
+          "name": "Sqript",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1184929,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/forgemods/required/ACsGuis-1.4.2-beta.jar",
+            "MD5": "db7fa76f3b621ea505c2d49a7d19b0f8"
+          }
+        },
+        {
+          "id": "fr.dynamx.addons.basics:dynamx_basics:1.0.13@jar",
+          "name": "DynamX Basics Addon",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 262470,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/forgemods/required/BasicsAddon-1.0.13-for-DynamX-4.2.0-beta.jar",
+            "MD5": "3c4d68aae8b4c2e94b299aa102c1a890"
+          }
+        },
+        {
+          "id": "team.chisel:chisel:MC1.12.2-1.0.2.45@jar",
+          "name": "Chisel",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 4755282,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/forgemods/required/Chisel-MC1.12.2-1.0.2.45.jar",
+            "MD5": "54afc298f94e708f0e1cdf399200b2cb"
+          }
+        },
+        {
+          "id": "team.chisel:ctm:MC1.12.2-1.0.2.31@jar",
+          "name": "CTM",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 199045,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/forgemods/required/CTM-MC1.12.2-1.0.2.31.jar",
+            "MD5": "77a8bb5486c97e3eaa6f45e5bd768864"
+          }
+        },
+        {
+          "id": "noppes.npcs:customnpcs:1.12@jar",
+          "name": "CustomNPCs",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 10440159,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/forgemods/required/CustomNPCs_1.12.2-01Oct19.jar",
+            "MD5": "e8f289624d99a67ee3b78c6524b96b45"
+          }
+        },
+        {
+          "id": "com.modularmods.mcgltf.dynamx:dynamxmod:1.0.0@jar",
+          "name": "DynamX",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 4493035,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/forgemods/required/DynamX-4.2.0-beta-all.jar",
+            "MD5": "7db1dc0d5b113764c7a159e671b65ec6"
+          }
+        },
+        {
+          "id": "com.mrcrayfish.furniture:cfm:6.3.2@jar",
+          "name": "MrCrayfish's Furniture Mod",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 2439199,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/forgemods/required/furniture-6.3.2-1.12.2.jar",
+            "MD5": "c337d9b9b5465ba6ac78a2ca9f3dbf7c"
+          }
+        },
+        {
+          "id": "com.github.lunatrius.core:lunatriuscore:1.2.0.42@jar",
+          "name": "LunatriusCore",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 76753,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/forgemods/required/LunatriusCore-1.12.2-1.2.0.42-universal.jar",
+            "MD5": "0dae43ef5376822db0399ad254207aa3"
+          }
+        },
+        {
+          "id": "net.optifine:optifine:1.12.2_HD_U_E3@jar",
+          "name": "OptiFine 1.12.2_HD_U_E3",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 2444057,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/forgemods/required/OptiFine_1.12.2_HD_U_E3.jar",
+            "MD5": "7ec95c57ac1a224d6eb93bd370e4ac37"
+          }
+        },
+        {
+          "id": "net.mcreator:routemod:1.0.0@jar",
+          "name": "RouteMod",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 19461089,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/forgemods/required/RouteMod-1.1.0.jar",
+            "MD5": "8a3868ffd961d07b5689bc2c52883073"
+          }
+        },
+        {
+          "id": "com.github.lunatrius:schematica:1.8.0.169@jar",
+          "name": "Schematica",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 336150,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/forgemods/required/Schematica-1.12.2-1.8.0.169-universal.jar",
+            "MD5": "c779a8cd4fd0e99572385a529b790c73"
+          }
+        },
+        {
+          "id": "com.valestria.rp:valestriarp:1.0.0@jar",
+          "name": "ValestriaRP",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 5037274,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/forgemods/required/valestriarp-1.0.jar",
+            "MD5": "aeeaaaab39c2dbf098eff6c77e52cbd0"
+          }
+        },
+        {
+          "id": "com.sk89q:worldedit:6.1.10-SNAPSHOT;3978-1e3af45@jar",
+          "name": "WorldEdit",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1479104,
+            "url": "https://raw.githubusercontent.com/Lucasxd51/ValestriaRP/main/helios/servers/valestria-1.12.2/forgemods/required/worldedit-forge-mc1.12.2-6.1.10-SNAPSHOT-dist.jar",
+            "MD5": "6bbc8250b88fd60b1bc0d6103019e820"
+          }
+        },
+        {
           "id": "en_US.lang",
           "name": "en_US.lang",
           "type": "File",
